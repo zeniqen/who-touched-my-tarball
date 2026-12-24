@@ -1,5 +1,7 @@
 # WhoTouchedMyTarball
 
+[![Architecture diagram of zeniqen/who-touched-my-tarball](https://gitdiagram.com/zeniqen/who-touched-my-tarball/diagram.png)](https://gitdiagram.com/zeniqen/who-touched-my-tarball?utm_source=readme&utm_medium=picture)
+
 **Does the package you install match the code you reviewed?**
 
 Developers read source code on GitHub, but they install tarballs from npm and PyPI. Those are built by release scripts and uploaded by whoever holds the publish token, so nothing guarantees they match the repository. The XZ backdoor (CVE-2024-3094) lived only in the release tarball. In September 2025, hijacked npm accounts published versions of `debug`, `chalk` and other packages carrying code that never existed on GitHub.
